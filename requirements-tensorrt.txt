@@ -1,4 +1,0 @@
-# TensorRT + GPU inference — cài sau khi đã có CUDA/driver phù hợp
-# pip install -r requirements-tensorrt.txt
-tensorrt
-pycuda

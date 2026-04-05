@@ -1,11 +1,13 @@
 # export_onnx.py
 # Purpose: Exports trained face recognition models to ONNX format for deployment.
 
+import os
+
 import torch
 
 
 def load_model(model_path):
-    if not torch.os.path.exists(model_path):
+    if not os.path.exists(model_path):
         raise FileNotFoundError(f"[ERROR] Model file not found: {model_path}")
 
     print(f"[INFO] Loading model from: {model_path}")

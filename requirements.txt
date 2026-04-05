@@ -1,8 +1,22 @@
 # Core — cài bằng: pip install -r requirements.txt
+# Gộp từ requirements cũ (dev + TensorRT + Jetson).
+#
+# Jetson (linux + aarch64): torch/tensorrt thường có sẵn JetPack — gói torch bên dưới bị bỏ qua;
+# onnxruntime-gpu được chọn tự động thay cho onnxruntime.
+
 PyYAML>=6.0
 numpy>=1.24
 pillow>=10.0
 onnx>=1.14
-onnxruntime>=1.16
-torch>=2.0
+
+# CPU (Windows/macOS/Linux x86_64); tránh xung đột với dòng Jetson bên dưới
+onnxruntime>=1.16; sys_platform == "win32" or sys_platform == "darwin" or (sys_platform == "linux" and platform_machine != "aarch64")
+onnxruntime-gpu>=1.16; sys_platform == "linux" and platform_machine == "aarch64"
+
+torch>=2.0; not (sys_platform == "linux" and platform_machine == "aarch64")
+
 pytest>=7.0.0
+
+# TensorRT + CUDA — chỉ khi đã có CUDA/driver phù hợp (máy dev GPU hoặc build engine)
+tensorrt
+pycuda>=2022.1
