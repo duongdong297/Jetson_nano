@@ -26,7 +26,7 @@ def verify_onnx(model_path):
 
 def compare_outputs(pytorch_path, onnx_path, input_shape):
     print("[INFO] Loading PyTorch model...")
-    pytorch_model = torch.load(pytorch_path, map_location="cpu")
+    pytorch_model = torch.load(pytorch_path, map_location="cpu", weights_only=False)
     pytorch_model.eval()
 
     dummy_input = torch.randn(input_shape)
