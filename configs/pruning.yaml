@@ -1,0 +1,5 @@
+pruning_amount: 0.3
+
+model_path: models/original/arcface_best_v2.pth
+
+output_path: models/zip/arcface_pruned.pth

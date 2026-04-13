@@ -2,10 +2,14 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
-
+.vscode/
 # Model / TensorRT artifacts (thường >100MB — GitHub từ chối push)
 models/original/*.pt
 models/original/*.pth
 models/onnx/*.onnx
 models/engine/*.engine
 models/engine/*.plan
+models/quantized/*.pt
+models/quantized/*.pth
+models/zip/*.pth
+models/onnx/*.data

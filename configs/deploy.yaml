@@ -7,9 +7,10 @@ model:
   batch_size: 1
 
 paths:
-  pytorch_model: models/original/model.pt
-  onnx_model:    models/onnx/model.onnx
-  engine_path:   models/engine/model.engine
+  root_path: /D:/Lab/BME1/Jetson_Nano/Jetson_nano
+  pytorch_model: models/quantized/arcface_quantized.pth
+  onnx_model:    models/onnx/arcface.onnx
+  engine_path:   models/engine/arcface.engine
 
 # Jetson Nano specific settings
 jetson:

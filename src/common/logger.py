@@ -17,3 +17,7 @@ def get_logger(name=__name__, level=logging.INFO):
         logger.addHandler(handler)
     logger.setLevel(level)
     return logger
+
+def setup_logger(name=__name__, level=logging.INFO):
+    """Setup and return a logger instance."""
+    return get_logger(name, level)

@@ -3,8 +3,8 @@
 # Purpose: Runs the ONNX export pipeline.
 
 set -e
-echo "[INFO] Starting ONNX export..."
-python src/export/export_onnx.py
-echo "[INFO] Verifying ONNX model..."
-python src/export/verify_onnx.py
+echo "[INFO] Starting ONNX export"
+python -m src.export.export_onnx
+echo "[INFO] Verifying ONNX model"
+python -m src.export.verify_onnx
 echo "[INFO] Export pipeline complete."

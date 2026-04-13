@@ -4,7 +4,7 @@
 import yaml
 import os
 
-CONFIG_PATH = os.path.join(os.path.dirname(__file__), "../../../configs/deploy.yaml")
+CONFIG_PATH = os.path.join(os.path.dirname(__file__), "D:\\Lab\\BME1\\Jetson_Nano\\Jetson_nano\\configs\\deploy.yaml")
 
 
 def load_config(path=CONFIG_PATH):
