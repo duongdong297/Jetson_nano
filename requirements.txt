@@ -1,0 +1,13 @@
+# backend/requirements.txt
+# Dependencies for Person A — Backend & Logic module
+# Tested on Python 3.8+ / Jetson JetPack 5.x
+
+# ── Core (no extra install needed) ────────────────────────────────────────────
+# sqlite3   → stdlib
+# threading → stdlib
+# queue     → stdlib
+# logging   → stdlib
+# typing    → stdlib
+
+# ── Type checking (development only) ─────────────────────────────────────────
+mypy==1.10.0
