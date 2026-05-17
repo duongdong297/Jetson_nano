@@ -1,0 +1,8 @@
+numpy==1.26.4
+opencv-python==4.11.0.86
+streamlit==1.35.0
+ultralytics>=8.3.0
+insightface==0.7.3
+torch==2.11.0
+torchvision==0.26.0
+onnxruntime==1.18.0

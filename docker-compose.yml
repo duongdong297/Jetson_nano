@@ -1,0 +1,30 @@
+version: "3.8"
+
+services:
+  face-attendance:
+    build: .
+    container_name: face-attendance-app
+
+    # Auto restart if the container crashes
+    restart: unless-stopped
+
+    ports:
+      # Map host port 8501 → container port 8501 (Streamlit)
+      - "8501:8501"
+
+    volumes:
+      # Persist SQLite database across container restarts/rebuilds
+      - face_db:/app/data
+
+    devices:
+      # Pass the webcam through to the container
+      # If your webcam is /dev/video1, change both lines accordingly
+      - /dev/video0:/dev/video0
+
+    environment:
+      # Suppress Streamlit telemetry
+      - STREAMLIT_BROWSER_GATHER_USAGE_STATS=false
+
+# Named volume so Docker manages it (survives `docker-compose down`)
+volumes:
+  face_db:
