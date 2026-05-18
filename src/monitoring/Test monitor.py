@@ -1,15 +1,3 @@
-"""
-tests/test_monitor.py
-=====================
-Unit tests cho monitoring module (Person B).
-
-Coverage
---------
-FPSMeter      – moving average, edge cases (zero / negative latency).
-ResourceStats – get_stats() luôn trả đủ 4 key.
-Monitor       – lifecycle thread, update_metrics, get_latest_metrics, print_console.
-draw_overlay  – None-safe, HUD render không crash.
-"""
 
 from __future__ import annotations
 
