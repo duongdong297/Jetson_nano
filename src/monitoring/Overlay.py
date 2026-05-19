@@ -22,8 +22,8 @@ from typing import TYPE_CHECKING
 
 import numpy as np
 
-from app.core.types import FaceDetection, RuntimeMetrics
-from app.utils import setup_logger
+from src.core.types import FaceDetection, RuntimeMetrics
+from src.utils import setup_logger
 
 logger = setup_logger(__name__)
 
