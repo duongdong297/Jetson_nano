@@ -3,10 +3,11 @@ import time
 import numpy as np
 
 # Import các class từ module của bạn
-from app.monitoring.monitor import Monitor
-from app.monitoring.metrics import FPSMeter
-from app.monitoring.overlay import draw_overlay
-from app.core.types import FaceDetection
+# Sửa lại từ dòng 6 đến dòng 9 trong file của bạn:
+from src.monitoring.Monitor import Monitor
+from src.monitoring.Metrics import FPSMeter
+from src.monitoring.Overlay import draw_overlay
+from src.core.types import FaceDetection
 
 def main():
     # 1. Khởi tạo Monitor để đo CPU/RAM ngầm và FPSMeter để đo khung hình
