@@ -23,9 +23,9 @@ from __future__ import annotations
 import threading
 import time
 
-from app.core.types import RuntimeMetrics
-from app.monitoring.metrics import FPSMeter, ResourceStats
-from app.utils import setup_logger
+from src.core.types import RuntimeMetrics
+from src.monitoring.metrics import FPSMeter, ResourceStats
+from src.utils import setup_logger
 
 logger = setup_logger(__name__)
 
