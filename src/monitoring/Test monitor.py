@@ -5,11 +5,10 @@ import time
 
 import pytest
 
-from app.core.types import FaceDetection, RuntimeMetrics
-from app.monitoring.metrics import FPSMeter, ResourceStats
-from app.monitoring.monitor import Monitor
-from app.monitoring.overlay import draw_overlay
-
+from src.core.types import FaceDetection, RuntimeMetrics
+from src.monitoring.Metrics import FPSMeter, ResourceStats
+from src.monitoring.Monitor import Monitor
+from src.monitoring.Overlay import draw_overlay
 
 # ===========================================================================
 # FPSMeter
