@@ -23,9 +23,9 @@ from __future__ import annotations
 import threading
 import time
 
-from src.core.types import RuntimeMetrics
+from databaselogic.app.core.types import RuntimeMetrics
 from src.monitoring.metrics import FPSMeter, ResourceStats
-from src.utils import setup_logger
+from src.common.logger import setup_logger
 
 logger = setup_logger(__name__)
 
