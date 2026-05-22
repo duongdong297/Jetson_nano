@@ -22,7 +22,7 @@ from typing import Any
 
 import psutil
 
-from src.utils import setup_logger
+from src.common.logger import setup_logger
 
 logger = setup_logger(__name__)
 
